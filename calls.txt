@@ -1,0 +1,6 @@
+# call_id score error_code
+c1 82 0
+c2 67 504
+c3 91 0
+c4 82 500
+c5 55 504
